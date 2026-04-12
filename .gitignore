@@ -53,5 +53,14 @@ __azurite_db*__.json
 *.tfstate
 *.tfstate.backup
 .terraform/
-*.tfvars
 tfplan
+# Azure Functions
+.funcignore
+*.squashfs
+
+# VS Code (optional, some teams commit this)
+.vscode/
+
+# Terraform plan files
+tfplan
+*.tfplan
